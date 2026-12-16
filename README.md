@@ -1,12 +1,18 @@
 # chess-endgame-log
 
-A small, local-first Python CLI for chess players to log endgame practice. Each entry records a position, result, notes, and a review date in a plain JSON file on your machine. No account, no network, no game assets.
+A small, local-first Python CLI that helps chess players keep track of the endgames they practice. Each entry records a position, the result of your practice, your notes, and a review date — all stored in a plain JSON file on your own machine. No account, no network, no game assets, nothing to sign up for.
 
 Built and maintained by Asdale Dynamics, LLC — beginner-friendly, practical tools you can actually use.
 
+## Who this is for
+
+If you study endgames from books or videos and want to remember what you worked on, what still needs review, and when to come back to it, this is for you. It's built for adult improvers and club players who want a simple, private practice log without fuss.
+
 ## Usage
 
-Install from the project folder (Python 3.9+ required, no dependencies):
+You need Python 3.9 or newer. There are no extra packages to install.
+
+From the project folder:
 
 ```bash
 cd chess-endgame-log-cli
@@ -17,7 +23,11 @@ source .venv/bin/activate
 Add an endgame practice entry:
 
 ```bash
-python3 endgame_log.py add --position "Lucena: Ke1, Re1 vs Ke8, Re8, white to move" --result "won" --notes "Build a bridge with the rook on the 4th rank." --review-date 2026-12-23
+python3 endgame_log.py add \
+  --position "Lucena: Ke1, Re1 vs Ke8, Re8, white to move" \
+  --result "won" \
+  --notes "Build a bridge with the rook on the 4th rank." \
+  --review-date 2026-12-23
 ```
 
 List every logged entry:
@@ -47,7 +57,11 @@ python3 endgame_log.py export --output endgame_export.json
 Use a different storage file:
 
 ```bash
-python3 endgame_log.py --storage my_endgames.json add --position "Philidor" --result "draw" --notes "keep the rook on the third rank" --review-date 2026-12-27
+python3 endgame_log.py --storage my_endgames.json add \
+  --position "Philidor draw" \
+  --result "draw" \
+  --notes "Keep the rook on the third rank." \
+  --review-date 2026-12-27
 python3 endgame_log.py --storage my_endgames.json list
 ```
 
@@ -76,7 +90,7 @@ Dates use `YYYY-MM-DD`. The review date drives `review`, so you can see which po
 
 ## Credits
 
-Created by Asdale Dynamics, LLC (Dylan Asdale, Indiana). Plain-English, beginner-friendly tools and guides: https://dylanasdale.github.io
+Created by Asdale Dynamics, LLC (Dylan Asdale, Indiana) — plain-English, beginner-friendly tools and guides: https://dylanasdale.github.io
 
 ## License
 

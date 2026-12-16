@@ -33,6 +33,7 @@ pytest
 
 - `pytest`: 9 passed (tests/test_endgame_log.py)
 - CLI e2e verified: add, list, review (with --as-of), export all work; invalid input rejected with exit code 1; entries persist to JSON with incrementing IDs
+- README polished with warmer beginner-friendly tone and copy-paste Usage commands
 - No TODOs, stubs, or placeholder content found in code files
 - LICENSE copyright line matches exactly: `Copyright (c) 2026 Asdale Dynamics, LLC`
 - README credits Asdale Dynamics, LLC and contains a Usage section with copy-paste commands
